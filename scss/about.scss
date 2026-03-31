@@ -1,0 +1,99 @@
+.about-page {
+  padding-top: 150px;
+  max-width: 980px;
+  margin: 0 auto 120px auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.about-section,
+.quotes-section {
+  margin-bottom: 100px;
+}
+
+.about-section h1,
+.quotes-section h1 {
+  font-size: 48px;
+  font-style: italic;
+  letter-spacing: 4px;
+}
+
+.underline {
+  width: 250px;
+  height: 2px;
+  background: black;
+  margin: 20px 0 40px 0;
+}
+
+.about-section p {
+  max-width: 800px;
+  line-height: 1.8;
+  font-size: 14px;
+  font: normal normal normal 16px/19px Gill Sans;
+  letter-spacing: 1.6px;
+}
+
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.quote img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.quote-text p {
+  max-width: 385px;
+  font-size: 14px;
+  line-height: 1.8;
+  font: italic normal normal 16px/19px Gill Sans;
+  letter-spacing: 1.6px;
+}
+
+.quote-text span {
+  display: block;
+  margin-top: 20px;
+  color: #79addc;
+  font-style: italic;
+  text-align: right;
+}
+@media (max-width: 900px) {
+  .about-section h1,
+  .quotes-section h1 {
+    font-size: 36px;
+  }
+
+  .quote {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quote img {
+    width: 100%;
+    height: auto;
+  }
+
+  .quote-text p {
+    max-width: 100%;
+  }
+
+  .quote-text span {
+    text-align: left;
+  }
+}
+
+@media (max-width: 500px) {
+  .about-section h1,
+  .quotes-section h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .underline {
+    width: 120px;
+  }
+}
